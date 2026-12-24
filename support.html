@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hearth · Support</title><meta name="description" content="Help with Hearth: purchases, sound and downloads."><meta name="theme-color" content="#0a0807">
+<link rel="icon" href="img/icon.png"><style>
+:root{color-scheme:dark;--ink:#0a0807;--card:#14100d;--line:rgba(238,194,111,.16);--gold:#eec26f;--ember:#ff8a3c;--text:#efe7dc;--soft:#b9ad9d;
+--serif:ui-serif,"New York",Georgia,"Geeza Pro","Noto Naskh Arabic",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font:17px/1.8 -apple-system,system-ui,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.3;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:absolute;inset:0 0 auto;z-index:3}
+header .wrap{display:flex;align-items:center;gap:22px;padding-top:20px;padding-bottom:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font:600 20px var(--serif);margin-inline-end:auto}
+.brand img{width:34px;height:34px;border-radius:9px}
+header nav{display:flex;gap:20px;font-size:15px}header nav a{color:var(--text);opacity:.82}
+button.lang{font:inherit;font-size:14px;color:var(--gold);background:rgba(10,8,7,.55);border:1px solid var(--line);border-radius:99px;padding:5px 16px;cursor:pointer}
+.hero{position:relative;min-height:clamp(640px,92vh,860px);display:flex;align-items:flex-end;justify-content:center;text-align:center;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(9px) saturate(1.15);transform:scale(1.07)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,7,.72),rgba(10,8,7,.18) 34%,rgba(10,8,7,.7) 70%,var(--ink) 98%)}
+.hero .in{position:relative;z-index:2;padding:0 24px 74px}
+.hero .icon{width:104px;height:104px;border-radius:25px;box-shadow:0 0 70px 8px rgba(255,138,60,.34),0 18px 40px rgba(0,0,0,.55)}
+.hero h1{font-size:clamp(46px,9vw,92px);margin:22px 0 0;letter-spacing:-.01em}
+.hero p{font:400 clamp(19px,2.6vw,25px)/1.6 var(--serif);color:#f6efe4;margin:6px auto 26px;max-width:30em;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.soon{display:inline-block;padding:11px 28px;border-radius:99px;color:#1b1206;font-weight:650;background:linear-gradient(180deg,#f8d999,#e8b963);box-shadow:0 10px 34px rgba(238,194,111,.25)}
+.devices{display:block;margin-top:16px;color:var(--soft);font-size:14px;letter-spacing:.04em}
+section{padding:76px 0 0}
+section h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px;text-align:center}
+.lead{color:var(--soft);text-align:center;margin:0 auto 38px;max-width:34em}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.card{background:linear-gradient(180deg,#17120e,#100c0a);border:1px solid var(--line);border-radius:22px;padding:28px}
+.card h3{margin:0 0 8px;font-size:21px;color:var(--gold)}.card p{margin:0;color:var(--soft)}
+figure{margin:0;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;background:var(--card)}
+figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s ease}figure:hover img{transform:scale(1.045)}
+figcaption{position:absolute;inset:auto 0 0;padding:52px 20px 16px;background:linear-gradient(transparent,rgba(0,0,0,.86));font:600 21px var(--serif)}
+figcaption small{display:block;font:400 13px -apple-system,system-ui,sans-serif;color:var(--soft)}
+.quiet{margin-top:76px;text-align:center;border-block:1px solid var(--line);padding:30px 24px;font:400 clamp(20px,3vw,27px) var(--serif);color:var(--gold)}
+.page{max-width:760px;margin:0 auto;padding:124px 24px 20px}
+.page h1{font-size:clamp(32px,6vw,48px);margin:0;color:var(--gold)}
+.page .date{color:var(--soft);font-size:14px;margin-bottom:26px}
+.page .card{margin:0 0 16px;padding:24px 28px}.page h2{font-size:20px;margin:0 0 6px}.page p{margin:0;white-space:pre-line;color:#d8cec0}
+.mail{display:inline-block;margin-top:14px}
+footer{margin-top:80px;padding:34px 0 44px;border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center}
+footer nav{display:flex;justify-content:center;gap:24px;margin-bottom:10px;flex-wrap:wrap}
+.js [data-l]{display:none}.js[lang=en] [data-l=en],.js[lang=ar] [data-l=ar]{display:revert}
+@media (max-width:760px){.grid{grid-template-columns:1fr}figure{aspect-ratio:16/11}header nav{order:3;width:100%}.hero{min-height:680px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><script>
+(function(){var d=document.documentElement,q=new URLSearchParams(location.search).get('lang'),s;
+try{s=localStorage.getItem('lang')}catch(e){}
+function set(l){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}}
+d.classList.add('js');set(q||s||((navigator.language||'').indexOf('ar')===0?'ar':'en'));
+window.swap=function(){set(d.lang==='ar'?'en':'ar')}})();
+</script></head><body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="img/icon.png" alt="">Hearth</a><nav><a href="support.html"><span data-l="en" lang="en" dir="ltr">Support</span><span data-l="ar" lang="ar" dir="rtl">الدعم</span></a><a href="privacy.html"><span data-l="en" lang="en" dir="ltr">Privacy</span><span data-l="ar" lang="ar" dir="rtl">الخصوصية</span></a></nav>
+<button class="lang" onclick="swap()"><span data-l="en" lang="en" dir="ltr">العربية</span><span data-l="ar" lang="ar" dir="rtl">English</span></button></div></header>
+<main class="page"><article data-l="en" lang="en" dir="ltr"><h1>Support</h1><p>Tell us your device and what happened. We reply by email.</p><p><a class="soon mail" href="mailto:xrrci@yahoo.com">xrrci@yahoo.com</a></p><br><div class="card"><h2>Restore a purchase</h2><p>Open the Store in Hearth and choose Restore Purchases, signed in with the Apple Account that bought it.</p></div><div class="card"><h2>Cancel the subscription</h2><p>In your Apple Account settings, under Subscriptions. It stays open until the end of the paid month.</p></div><div class="card"><h2>Sound after leaving the app</h2><p>On iPhone and iPad it stops by default. To keep it, turn on Settings, Audio, Play in the background.</p></div><div class="card"><h2>Downloaded scenes</h2><p>Scenes download when you choose them. You can delete any of them in Settings to free space.</p></div></article><article data-l="ar" lang="ar" dir="rtl"><h1>الدعم</h1><p>قول لنا نوع جهازك ووش صار، ونرد عليك بالإيميل.</p><p><a class="soon mail" href="mailto:xrrci@yahoo.com">xrrci@yahoo.com</a></p><br><div class="card"><h2>استعادة مشترياتك</h2><p>افتح المتجر في Hearth واختر «استعادة المشتريات»، وأنت داخل بنفس حساب Apple اللي اشتريت به.</p></div><div class="card"><h2>إلغاء الاشتراك</h2><p>من إعدادات حساب Apple، تحت «الاشتراكات». ويبقى مفتوح لين ينتهي الشهر المدفوع.</p></div><div class="card"><h2>الصوت بعد الخروج من التطبيق</h2><p>في iPhone وiPad يوقف تلقائيًا. عشان يستمر فعّل: الإعدادات، الصوت، «الصوت في الخلفية».</p></div><div class="card"><h2>المشاهد المنزّلة</h2><p>المشهد ينزل لما تختاره، وتقدر تحذف أي مشهد من الإعدادات عشان توفر مساحة.</p></div></article></main>
+<footer><nav><a href="index.html">Hearth</a><a href="support.html"><span data-l="en" lang="en" dir="ltr">Support</span><span data-l="ar" lang="ar" dir="rtl">الدعم</span></a><a href="privacy.html"><span data-l="en" lang="en" dir="ltr">Privacy</span><span data-l="ar" lang="ar" dir="rtl">الخصوصية</span></a></nav><div data-l="en" lang="en" dir="ltr">Made in the Sultanate of Oman</div><div data-l="ar" lang="ar" dir="rtl">صُنع في سلطنة عُمان</div></footer>
+</body></html>
